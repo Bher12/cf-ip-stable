@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-31 17:57:18",
+  "time": "2026-12-31 17:57:34",
   "stages": {
     "数据源合并": 720,
     "TCP通过": 678,
@@ -13,5 +13,10 @@
   "final": 17,
   "prev": 17,
   "blocked": false,
-  "degraded": []
+  "degraded": [],
+  "publication": {
+    "status": "published",
+    "reason": "github",
+    "metadata_ok": true
+  }
 }
